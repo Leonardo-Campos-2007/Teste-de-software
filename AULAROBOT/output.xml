@@ -1,61 +1,146 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.12.1 on win32)" generated="2026-05-16T12:49:45.340455" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.12.1 on win32)" generated="2026-05-16T13:20:19.564703" rpa="false" schemaversion="5">
 <suite id="s1" name="Teste" source="C:\Users\leonardo.gcampos\Desktop\Teste-de-software\AULAROBOT\teste.robot">
-<test id="s1-t1" name="Teste de cadastro do nome" line="6">
+<test id="s1-t1" name="Teste de cadastro do nome" line="10">
 <kw name="Cadastra Usuario" owner="myrobot">
-<msg time="2026-05-16T12:49:45.356294" level="INFO">Cadastro: 'user':'Prof Magal','senha':'0123456'</msg>
-<arg>Prof Magal</arg>
-<arg>0123456</arg>
-<status status="PASS" start="2026-05-16T12:49:45.356294" elapsed="0.000000"/>
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
 <kw name="O Nome Cadastrado Deve Ser" owner="myrobot">
-<arg>Prof Magal</arg>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<arg>${nome}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-05-16T12:49:45.356294" elapsed="0.010016"/>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </test>
-<test id="s1-t2" name="Teste de cadastro de senha" line="10">
+<test id="s1-t2" name="Teste de cadastro de senha" line="14">
 <kw name="Cadastra Usuario" owner="myrobot">
-<msg time="2026-05-16T12:49:45.366310" level="INFO">Cadastro: 'user':'Prof Magal','senha':'0123456'</msg>
-<arg>Prof Magal</arg>
-<arg>0123456</arg>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
 <kw name="A Senha Cadastrada Deve Ser" owner="myrobot">
-<arg>Prof Magal</arg>
-<arg>0123456</arg>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </test>
-<test id="s1-t3" name="Teste de login válido" line="14">
+<test id="s1-t3" name="Teste de usuario inválido" line="18">
 <kw name="Cadastra Usuario" owner="myrobot">
-<msg time="2026-05-16T12:49:45.366310" level="INFO">Cadastro: 'user':'Prof Magal','senha':'0123456'</msg>
-<arg>Prof Magal</arg>
-<arg>0123456</arg>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
 <kw name="Usuario Solicita Acesso" owner="myrobot">
-<arg>Prof Magal</arg>
-<arg>0123456</arg>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<arg>Zoe Magal</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="O Estado Deve Ser" owner="myrobot">
+<arg>offline</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</test>
+<test id="s1-t4" name="Teste de senha inválida" line="23">
+<kw name="Cadastra Usuario" owner="myrobot">
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="Usuario Solicita Acesso" owner="myrobot">
+<arg>${nome}</arg>
+<arg>12345</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="O Estado Deve Ser" owner="myrobot">
+<arg>offline</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</test>
+<test id="s1-t5" name="Teste de senha e login inválidos" line="28">
+<kw name="Cadastra Usuario" owner="myrobot">
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="Usuario Solicita Acesso" owner="myrobot">
+<arg>Zoe Magal</arg>
+<arg>12345</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="O Estado Deve Ser" owner="myrobot">
+<arg>offline</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</test>
+<test id="s1-t6" name="Teste de login válido" line="33">
+<kw name="Dado que o usuario esta logado">
+<kw name="Cadastra Usuario" owner="myrobot">
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nomeCadastrado}</arg>
+<arg>${senhaCadastrada}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="Usuario Solicita Acesso" owner="myrobot">
+<arg>${nomeCadastrado}</arg>
+<arg>${senhaCadastrada}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
 <kw name="O Estado Deve Ser" owner="myrobot">
 <arg>online</arg>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-05-16T12:49:45.366310" elapsed="0.000000"/>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
 </test>
-<status status="PASS" start="2026-05-16T12:49:45.340455" elapsed="0.025855"/>
+<test id="s1-t7" name="Teste de logout" line="37">
+<kw name="Dado que o usuario esta logado">
+<kw name="Cadastra Usuario" owner="myrobot">
+<msg time="2026-05-16T13:20:19.586026" level="INFO">Cadastro: 'user':'Prof Magal','senha':'UC24203099'</msg>
+<arg>${nomeCadastrado}</arg>
+<arg>${senhaCadastrada}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="Usuario Solicita Acesso" owner="myrobot">
+<arg>${nomeCadastrado}</arg>
+<arg>${senhaCadastrada}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<arg>${nome}</arg>
+<arg>${matricula}</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="O Usuaria Encerra O Acesso" owner="myrobot">
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<kw name="O Estado Deve Ser" owner="myrobot">
+<arg>offline</arg>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-16T13:20:19.586026" elapsed="0.000000"/>
+</test>
+<status status="PASS" start="2026-05-16T13:20:19.570306" elapsed="0.015720"/>
 </suite>
 <statistics>
 <total>
-<stat pass="3" fail="0" skip="0">All Tests</stat>
+<stat pass="7" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Teste" id="s1" pass="3" fail="0" skip="0">Teste</stat>
+<stat name="Teste" id="s1" pass="7" fail="0" skip="0">Teste</stat>
 </suite>
 </statistics>
 <errors>

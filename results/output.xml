@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.12.1 on win32)" generated="2026-05-23T13:02:33.143944" rpa="false" schemaversion="5">
+<suite id="s1" name="Teste-de-software" source="C:\Users\leonardo.gcampos\Desktop\Teste-de-software">
+<suite id="s1-s1" name="AULAROBOT2" source="C:\Users\leonardo.gcampos\Desktop\Teste-de-software\AULAROBOT2">
+<suite id="s1-s1-s1" name="Web" source="C:\Users\leonardo.gcampos\Desktop\Teste-de-software\AULAROBOT2\web.robot">
+<test id="s1-s1-s1-t1" name="Teste se pesquisa por Kedungjenar mantem Kedungjenar" line="17">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-23T13:02:33.376096" level="INFO">Opening browser 'chrome' to base url 'https://www.testmuai.com/selenium-playground/bootstrap-dual-list-box-demo/'.</msg>
+<arg>${bootstrap-dual-list-box-demo}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-23T13:02:33.375016" elapsed="2.814426"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-23T13:02:38.189698" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-23T13:02:36.189442" elapsed="2.000256"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-23T13:02:38.190704" level="INFO">Typing text 'Kedungjenar' into text field 'name=SearchDualList'.</msg>
+<arg>${textbox_pesquisa}</arg>
+<arg>Kedungjenar</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-23T13:02:38.189698" elapsed="0.053846"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Kedungjenar}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-23T13:02:38.243544" elapsed="0.022880"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-23T13:02:38.266528" elapsed="2.081617"/>
+</kw>
+<status status="PASS" start="2026-05-23T13:02:33.373009" elapsed="6.975136"/>
+</test>
+<status status="PASS" start="2026-05-23T13:02:33.180001" elapsed="7.172539"/>
+</suite>
+<status status="PASS" start="2026-05-23T13:02:33.177029" elapsed="7.177746"/>
+</suite>
+<status status="PASS" start="2026-05-23T13:02:33.146945" elapsed="7.209930"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Teste-de-software" id="s1" pass="1" fail="0" skip="0">Teste-de-software</stat>
+<stat name="AULAROBOT2" id="s1-s1" pass="1" fail="0" skip="0">Teste-de-software.AULAROBOT2</stat>
+<stat name="Web" id="s1-s1-s1" pass="1" fail="0" skip="0">Teste-de-software.AULAROBOT2.Web</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
